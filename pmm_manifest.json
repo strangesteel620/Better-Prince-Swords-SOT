@@ -1,0 +1,19 @@
+{
+  "mods": [
+    {
+      "author": "STRANGEsingh",
+      "description": "Replace's prince's Sword with better modeled swords",
+      "file": "Better Swords by STRANGE.jtmod",
+      "game": "SoT",
+      "id": "1",
+      "image": "Better Swords by STRANGE/Screenshot 2026-12-24 010827.png",
+      "name": "Strange's Better Swords for Prince",
+      "sha256": "cb94715f5641800a4426c0ccc04d9ce902bae3c90ba63ae4418597b8f28bb2cc",
+      "size": 20365068,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "0.1"
+    }
+  ],
+  "schema_version": 1
+}
